@@ -1,0 +1,20 @@
+2025-09-18 00:21:13,341 - __main__ - INFO - Starting BatteryAlert application...
+2025-09-18 00:21:13,341 - src.system_tray - INFO - Starting system tray application
+2025-09-18 00:21:13,342 - src.battery_monitor - INFO - Battery monitoring started
+2025-09-18 00:28:09,073 - src.system_tray - INFO - Notification history requested: 0 entries
+2025-09-18 00:29:12,838 - src.system_tray - INFO - Battery status requested: Battery: 65%
+Status: Charging
+
+2025-09-18 00:54:50,017 - src.system_tray - INFO - Battery status requested: Battery: 86%
+Status: Charging
+
+2025-09-18 01:26:00,414 - src.system_tray - INFO - Battery status requested: Battery: 99%
+Status: Charging
+
+2025-09-18 01:35:13,432 - src.notification_manager - INFO - Toast notification sent: Battery Fully Charged
+2025-09-18 01:38:59,641 - __main__ - INFO - Starting BatteryAlert application...
+2025-09-18 01:38:59,642 - src.system_tray - INFO - Starting system tray application
+2025-09-18 01:38:59,644 - src.battery_monitor - INFO - Battery monitoring started
+2025-09-18 01:44:47,678 - __main__ - INFO - Starting BatteryAlert application...
+2025-09-18 01:44:47,678 - src.system_tray - INFO - Starting system tray application
+2025-09-18 01:44:47,679 - src.battery_monitor - INFO - Battery monitoring started
